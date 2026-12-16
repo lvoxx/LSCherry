@@ -57,11 +57,34 @@ Toon Shader for Blender and GooEngine is inspired by <a href="https://www.youtub
 
 ## 🏁 Getting Started <a name = "getting_started"></a>
 
-1. Download and install at [LSPotato](https://github.com/lvoxx/LSPotato)
+1. (Stable Use) Download and install at [LSPotato](https://github.com/lvoxx/LSPotato)
 
 [![🌸 Download Addon](https://img.shields.io/badge/Download_Addon-Here-186EDB?style=for-the-badge&logo=github)](https://github.com/lvoxx/LSPotato/releases/latest)
 
 <img width="499" height="254" alt="ảnh" src="docs\assets\addon-preview.png" />
+
+2. (Fully control of LSCherry) Connect the Remote Asset Library in Blender or manually download at [Latest Release](https://github.com/lvoxx/LSCherry/releases/latest)
+
+**Requirements:** Blender 5.2 or later.
+
+1. Open **Edit → Preferences → Asset Libraries**.
+2. Click the `+` button.
+3. Select **Add Remote Asset Library**.
+4. Enter the following information:
+
+   - **Name:** `LSCherry`
+   - **URL:** `https://lvoxx.github.io/LSCherry/`
+
+5. Click **Add Library** to register the remote library.
+6. Open the **Asset Browser** and select your newly added library.
+
+<img width="683" height="251" alt="image" src="https://github.com/user-attachments/assets/4e31f15a-760e-48b3-a01c-e9046e9a9618" />
+
+<img width="1920" height="1047" alt="image" src="https://github.com/user-attachments/assets/c6f782d4-4243-43be-a208-91f78689d1ec" />
+
+You can now browse available assets, view their thumbnails, and download individual assets when needed.
+
+**Note:** The remote library requires an active internet connection to access assets that have not yet been cached locally.
 
 ---
 
