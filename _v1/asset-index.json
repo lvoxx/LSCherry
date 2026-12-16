@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0.0",
+  "asset_size_bytes": 65280962,
+  "asset_count": 344,
+  "file_count": 1,
+  "pages": [
+    {
+      "url": "_v1/assets-00000.json",
+      "hash": "SHA256:b67603c2ae0a12c04924ac4174e99432980a4a9c1b18845413ddb225d3cdef44"
+    }
+  ],
+  "catalogs": [
+    {
+      "path": "Quick Use",
+      "uuids": [
+        "2715dba9-462c-4910-92a2-7eef79e9171b"
+      ],
+      "simple_name": "Quick Use"
+    },
+    {
+      "path": "Shader",
+      "uuids": [
+        "6d494a3e-778e-435f-a548-c70ce1bb7e49"
+      ],
+      "simple_name": "Shader"
+    },
+    {
+      "path": "Shader/Color",
+      "uuids": [
+        "6832cecf-7426-4d60-afd7-0a91383358f0"
+      ],
+      "simple_name": "Shader-Color"
+    },
+    {
+      "path": "Shader/Input",
+      "uuids": [
+        "bd02c04b-d1ad-4c9d-a00c-d295068d458a"
+      ],
+      "simple_name": "Shader-Input"
+    },
+    {
+      "path": "Shader/Input/Shading",
+      "uuids": [
+        "a28434eb-2c05-4d9e-a570-221c1ab5b385"
+      ],
+      "simple_name": "Shader-Input-Shading"
+    },
+    {
+      "path": "Shader/Input/Vector",
+      "uuids": [
+        "d7016b81-35ce-476d-8503-7cacf72a38ba"
+      ],
+      "simple_name": "Shader-Input-Vector"
+    },
+    {
+      "path": "Shader/Masking",
+      "uuids": [
+        "65f09ae8-052a-4720-bb25-6f61bd4a79f8"
+      ],
+      "simple_name": "Shader-Masking"
+    },
+    {
+      "path": "Shader/Output",
+      "uuids": [
+        "270928ba-7319-4036-bc53-c3a8397fe1c6"
+      ],
+      "simple_name": "Shader-Output"
+    },
+    {
+      "path": "Shader/Output/Pre Output",
+      "uuids": [
+        "078038a0-68e5-4a8d-820d-3ecb7a353662"
+      ],
+      "simple_name": "Shader-Output-Pre Output"
+    },
+    {
+      "path": "Shader/Shader",
+      "uuids": [
+        "f066bfb8-aa65-4503-9608-cdfb4cfd2644"
+      ],
+      "simple_name": "Shader-Shader"
+    },
+    {
+      "path": "Shader/Texture",
+      "uuids": [
+        "a0bef5e5-1981-44fc-ac1e-d7919cf8752b"
+      ],
+      "simple_name": "Shader-Texture"
+    },
+    {
+      "path": "Shader/Texture/Procedural",
+      "uuids": [
+        "613b2b84-bf5b-41ce-8ec7-d4cbbcfe12dc"
+      ],
+      "simple_name": "Shader-Texture-Procedural"
+    },
+    {
+      "path": "Shader/Utilities",
+      "uuids": [
+        "aefde383-5072-44c2-b66d-2b720345736f"
+      ],
+      "simple_name": "Shader-Utilities"
+    },
+    {
+      "path": "Shader/Utilities/Basic Math",
+      "uuids": [
+        "ef7cba19-da75-45c8-8fd7-f89cfe6e7cac"
+      ],
+      "simple_name": "Shader-Utilities-Basic Math"
+    },
+    {
+      "path": "Shader/Utilities/Branch",
+      "uuids": [
+        "af3a8e8e-2f9f-4cb9-ac18-402355fa816e"
+      ],
+      "simple_name": "Shader-Utilities-Branch"
+    },
+    {
+      "path": "Shader/Utilities/Builder",
+      "uuids": [
+        "9072d042-ef63-4103-9974-817eb5a57d18"
+      ],
+      "simple_name": "Shader-Utilities-Builder"
+    },
+    {
+      "path": "Shader/Utilities/LS Math",
+      "uuids": [
+        "9a7fbc6e-bee7-47ca-aca2-3a973e8dc7a9"
+      ],
+      "simple_name": "Shader-Utilities-LS Math"
+    },
+    {
+      "path": "Shader/Utilities/LS Math/Branch",
+      "uuids": [
+        "b78ea58d-ea80-4eee-923a-1e7a2b32adf5"
+      ],
+      "simple_name": "Shader-Utilities-LS Math-Branch"
+    },
+    {
+      "path": "Shader/Utilities/LS Math/Compare",
+      "uuids": [
+        "d8c39d5f-2f50-4fdd-8184-244a241e8d00"
+      ],
+      "simple_name": "Shader-Utilities-LS Math-Compare"
+    },
+    {
+      "path": "Shader/Utilities/LS Math/Math",
+      "uuids": [
+        "6d93ba34-47a5-44e1-b8a3-67fa14bb11fd"
+      ],
+      "simple_name": "Shader-Utilities-LS Math-Math"
+    },
+    {
+      "path": "Shader/Utilities/LS Math/Operator",
+      "uuids": [
+        "373210ad-8126-48fb-aa37-aed3f8f0a75a"
+      ],
+      "simple_name": "Shader-Utilities-LS Math-Operator"
+    },
+    {
+      "path": "Shader/Utilities/LS Math/Switch",
+      "uuids": [
+        "699d2245-2fc2-4c39-843d-7d4a6dcdd503"
+      ],
+      "simple_name": "Shader-Utilities-LS Math-Switch"
+    },
+    {
+      "path": "Shader/Utilities/Stylized Toon",
+      "uuids": [
+        "be39994a-f239-4db1-9bcc-45d8c90a284a"
+      ],
+      "simple_name": "Shader-Utilities-Stylized Toon"
+    },
+    {
+      "path": "Shader/Utilities/Vector",
+      "uuids": [
+        "84a85961-b0f4-4835-84da-a431da1e5c02"
+      ],
+      "simple_name": "Shader-Utilities-Vector"
+    },
+    {
+      "path": "Shader/Vendor",
+      "uuids": [
+        "fdce3bb5-872f-4a83-ac4a-de35915eb98e"
+      ],
+      "simple_name": "Shader-Vendor"
+    },
+    {
+      "path": "Shader/Vendor/Individual",
+      "uuids": [
+        "ba2cc74e-f7a1-4395-a6f1-5464561f6f1a"
+      ],
+      "simple_name": "Shader-Vendor-Individual"
+    },
+    {
+      "path": "Shader/Vendor/Individual/AVG",
+      "uuids": [
+        "9e7945f7-2b1d-43f8-aa16-18ab6504f248"
+      ],
+      "simple_name": "Shader-Vendor-Individual-AVG"
+    },
+    {
+      "path": "Shader/Vendor/Individual/Festivity",
+      "uuids": [
+        "913941a7-f697-48d5-836a-74b022770edf"
+      ],
+      "simple_name": "Shader-Vendor-Individual-Festivity"
+    },
+    {
+      "path": "Shader/Vendor/Individual/GloTAni",
+      "uuids": [
+        "e49e8b98-743f-44ea-a1b6-4deca8fd3d97"
+      ],
+      "simple_name": "Shader-Vendor-Individual-GloTAni"
+    },
+    {
+      "path": "Shader/Vendor/Individual/XTR",
+      "uuids": [
+        "9f0f654c-c48c-47d9-ba0d-71b366bba435"
+      ],
+      "simple_name": "Shader-Vendor-Individual-XTR"
+    },
+    {
+      "path": "Shader/Vendor/Industry",
+      "uuids": [
+        "034ff453-61c9-4408-862a-87e09d624da4"
+      ],
+      "simple_name": "Shader-Vendor-Industry"
+    },
+    {
+      "path": "Shader/Vendor/Industry/Hoyoverse",
+      "uuids": [
+        "0cbdd3d0-eb33-4abd-9933-89d035e6318f"
+      ],
+      "simple_name": "Shader-Vendor-Industry-Hoyoverse"
+    },
+    {
+      "path": "Shader/Vendor/Industry/Hoyoverse/GI",
+      "uuids": [
+        "6fb55478-ebce-4f18-9b3d-c0a59b7754ee"
+      ],
+      "simple_name": "Shader-Vendor-Industry-Hoyoverse-GI"
+    },
+    {
+      "path": "Shader/Vendor/Industry/Hoyoverse/HI3",
+      "uuids": [
+        "05d98b4c-8de3-4838-8e02-c22fbcb77d38"
+      ],
+      "simple_name": "Shader-Vendor-Industry-Hoyoverse-HI3"
+    },
+    {
+      "path": "Shader/Vendor/Industry/Hoyoverse/HSR",
+      "uuids": [
+        "9411c56a-e27c-40d6-8b19-b393670f4061"
+      ],
+      "simple_name": "Shader-Vendor-Industry-Hoyoverse-HSR"
+    },
+    {
+      "path": "Shader/Vendor/Industry/Hoyoverse/ZZZ",
+      "uuids": [
+        "e607cea7-32dc-4747-a8e9-ca93209b9f74"
+      ],
+      "simple_name": "Shader-Vendor-Industry-Hoyoverse-ZZZ"
+    },
+    {
+      "path": "Shader/Vendor/Industry/Kuro",
+      "uuids": [
+        "d3ae9a46-7c03-495e-9997-c44e35fd9af3"
+      ],
+      "simple_name": "Shader-Vendor-Industry-Kuro"
+    },
+    {
+      "path": "Shader/Vendor/Industry/Kuro/PGR",
+      "uuids": [
+        "22bb6036-2d36-45ac-b66a-f221d5bb3c9a"
+      ],
+      "simple_name": "Shader-Vendor-Industry-Kuro-PGR"
+    },
+    {
+      "path": "Shader/Vendor/Industry/Kuro/WuWa",
+      "uuids": [
+        "e5eb1352-4a98-4187-8e9b-c56acb00898f"
+      ],
+      "simple_name": "Shader-Vendor-Industry-Kuro-WuWa"
+    },
+    {
+      "path": "Shader/Vendor/Industry/MICA",
+      "uuids": [
+        "e9c0c549-ad28-44de-85b2-b6f00b982f8f"
+      ],
+      "simple_name": "Shader-Vendor-Industry-MICA"
+    },
+    {
+      "path": "Shader/Vendor/Industry/MICA/GF2",
+      "uuids": [
+        "954654c1-193d-4ff6-8779-716c1f5d6220"
+      ],
+      "simple_name": "Shader-Vendor-Industry-MICA-GF2"
+    },
+    {
+      "path": "Shader/Vendor/Industry/iDreamSky",
+      "uuids": [
+        "10626d7a-a75f-49b7-9d36-193b98d6dd87"
+      ],
+      "simple_name": "Shader-Vendor-Industry-iDreamSky"
+    },
+    {
+      "path": "Shader/Vendor/Industry/iDreamSky/Strinova",
+      "uuids": [
+        "b6b82f8d-335b-49b1-bff4-b738768e4cb4"
+      ],
+      "simple_name": "Shader-Vendor-Industry-iDreamSky-Strinova"
+    }
+  ]
+}
