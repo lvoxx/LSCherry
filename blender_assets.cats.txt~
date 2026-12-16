@@ -1,0 +1,52 @@
+# This is an Asset Catalog Definition file for Blender.
+#
+# Empty lines and lines starting with `#` will be ignored.
+# The first non-ignored line should be the version indicator.
+# Other lines are of the format "UUID:catalog/path/for/assets:simple catalog name"
+
+VERSION 1
+
+e3e0f1c5-7184-460c-a531-c0880b776d0a:Geometry:Geometry
+2715dba9-462c-4910-92a2-7eef79e9171b:Quick Use:Quick Use
+6d494a3e-778e-435f-a548-c70ce1bb7e49:Shader:Shader
+6832cecf-7426-4d60-afd7-0a91383358f0:Shader/Color:Shader-Color
+bd02c04b-d1ad-4c9d-a00c-d295068d458a:Shader/Input:Shader-Input
+a28434eb-2c05-4d9e-a570-221c1ab5b385:Shader/Input/Shading:Shader-Input-Shading
+d7016b81-35ce-476d-8503-7cacf72a38ba:Shader/Input/Vector:Shader-Input-Vector
+65f09ae8-052a-4720-bb25-6f61bd4a79f8:Shader/Masking:Shader-Masking
+270928ba-7319-4036-bc53-c3a8397fe1c6:Shader/Output:Shader-Output
+078038a0-68e5-4a8d-820d-3ecb7a353662:Shader/Output/Pre Output:Shader-Output-Pre Output
+f066bfb8-aa65-4503-9608-cdfb4cfd2644:Shader/Shader:Shader-Shader
+a0bef5e5-1981-44fc-ac1e-d7919cf8752b:Shader/Texture:Shader-Texture
+613b2b84-bf5b-41ce-8ec7-d4cbbcfe12dc:Shader/Texture/Procedural:Shader-Texture-Procedural
+aefde383-5072-44c2-b66d-2b720345736f:Shader/Utilities:Shader-Utilities
+ef7cba19-da75-45c8-8fd7-f89cfe6e7cac:Shader/Utilities/Basic Math:Shader-Utilities-Basic Math
+af3a8e8e-2f9f-4cb9-ac18-402355fa816e:Shader/Utilities/Branch:Shader-Utilities-Branch
+9072d042-ef63-4103-9974-817eb5a57d18:Shader/Utilities/Builder:Shader-Utilities-Builder
+9a7fbc6e-bee7-47ca-aca2-3a973e8dc7a9:Shader/Utilities/LS Math:Shader-Utilities-LS Math
+b78ea58d-ea80-4eee-923a-1e7a2b32adf5:Shader/Utilities/LS Math/Branch:Shader-Utilities-LS Math-Branch
+d8c39d5f-2f50-4fdd-8184-244a241e8d00:Shader/Utilities/LS Math/Compare:Shader-Utilities-LS Math-Compare
+6d93ba34-47a5-44e1-b8a3-67fa14bb11fd:Shader/Utilities/LS Math/Math:Shader-Utilities-LS Math-Math
+373210ad-8126-48fb-aa37-aed3f8f0a75a:Shader/Utilities/LS Math/Operator:Shader-Utilities-LS Math-Operator
+699d2245-2fc2-4c39-843d-7d4a6dcdd503:Shader/Utilities/LS Math/Switch:Shader-Utilities-LS Math-Switch
+be39994a-f239-4db1-9bcc-45d8c90a284a:Shader/Utilities/Stylized Toon:Shader-Utilities-Stylized Toon
+84a85961-b0f4-4835-84da-a431da1e5c02:Shader/Utilities/Vector:Shader-Utilities-Vector
+fdce3bb5-872f-4a83-ac4a-de35915eb98e:Shader/Vendor:Shader-Vendor
+ba2cc74e-f7a1-4395-a6f1-5464561f6f1a:Shader/Vendor/Individual:Shader-Vendor-Individual
+9e7945f7-2b1d-43f8-aa16-18ab6504f248:Shader/Vendor/Individual/AVG:Shader-Vendor-Individual-AVG
+913941a7-f697-48d5-836a-74b022770edf:Shader/Vendor/Individual/Festivity:Shader-Vendor-Individual-Festivity
+e49e8b98-743f-44ea-a1b6-4deca8fd3d97:Shader/Vendor/Individual/GloTAni:Shader-Vendor-Individual-GloTAni
+9f0f654c-c48c-47d9-ba0d-71b366bba435:Shader/Vendor/Individual/XTR:Shader-Vendor-Individual-XTR
+034ff453-61c9-4408-862a-87e09d624da4:Shader/Vendor/Industry:Shader-Vendor-Industry
+0cbdd3d0-eb33-4abd-9933-89d035e6318f:Shader/Vendor/Industry/Hoyoverse:Shader-Vendor-Industry-Hoyoverse
+6fb55478-ebce-4f18-9b3d-c0a59b7754ee:Shader/Vendor/Industry/Hoyoverse/GI:Shader-Vendor-Industry-Hoyoverse-GI
+05d98b4c-8de3-4838-8e02-c22fbcb77d38:Shader/Vendor/Industry/Hoyoverse/HI3:Shader-Vendor-Industry-Hoyoverse-HI3
+9411c56a-e27c-40d6-8b19-b393670f4061:Shader/Vendor/Industry/Hoyoverse/HSR:Shader-Vendor-Industry-Hoyoverse-HSR
+e607cea7-32dc-4747-a8e9-ca93209b9f74:Shader/Vendor/Industry/Hoyoverse/ZZZ:Shader-Vendor-Industry-Hoyoverse-ZZZ
+d3ae9a46-7c03-495e-9997-c44e35fd9af3:Shader/Vendor/Industry/Kuro:Shader-Vendor-Industry-Kuro
+22bb6036-2d36-45ac-b66a-f221d5bb3c9a:Shader/Vendor/Industry/Kuro/PGR:Shader-Vendor-Industry-Kuro-PGR
+e5eb1352-4a98-4187-8e9b-c56acb00898f:Shader/Vendor/Industry/Kuro/WuWa:Shader-Vendor-Industry-Kuro-WuWa
+e9c0c549-ad28-44de-85b2-b6f00b982f8f:Shader/Vendor/Industry/MICA:Shader-Vendor-Industry-MICA
+954654c1-193d-4ff6-8779-716c1f5d6220:Shader/Vendor/Industry/MICA/GF2:Shader-Vendor-Industry-MICA-GF2
+10626d7a-a75f-49b7-9d36-193b98d6dd87:Shader/Vendor/Industry/iDreamSky:Shader-Vendor-Industry-iDreamSky
+b6b82f8d-335b-49b1-bff4-b738768e4cb4:Shader/Vendor/Industry/iDreamSky/Strinova:Shader-Vendor-Industry-iDreamSky-Strinova

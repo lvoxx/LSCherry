@@ -1,0 +1,14 @@
+{
+  "api_versions": {
+    "v1": {
+      "url": "_v1/asset-index.json",
+      "hash": "SHA256:62c9bda9894387b8ee87ae70ab02c7733a26afa2b634d99349f4083bea9a0b7d"
+    }
+  },
+  "name": "LSCherry Asset Library",
+  "contact": {
+    "name": "Lvoxx",
+    "url": "https://github.com/lvoxx",
+    "email": "lvoxxartist@gmail.com"
+  }
+}
