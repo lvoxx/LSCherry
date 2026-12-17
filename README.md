@@ -1,6 +1,6 @@
 <p align="center">
   <a href="" rel="noopener">
-    <img width="60%" src="https://github.com/lvoxx/LSCherry/blob/main/doc/assets/banner.png?raw=1" alt="Project Banner">
+    <img width="80%" src="https://github.com/lvoxx/LSCherry/blob/main/doc/assets/banner.png?raw=1" alt="Project Banner">
   </a>
 </p>
 
@@ -9,16 +9,16 @@
 <p align="center">
   <a href="#">
     <img alt="GitHub Repo Stars" src="https://img.shields.io/github/stars/lvoxx/LSCherry?style=for-the-badge"/>
-  </a>&nbsp;&nbsp;
+  </a>  
   <a href="#">
     <img alt="Total Downloads" src="https://img.shields.io/github/downloads/lvoxx/LSCherry/total.svg?style=for-the-badge"/>
-  </a>&nbsp;&nbsp;
+  </a>  
   <a href="https://www.blender.org/">
     <img alt="Build for Blender" src="https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white"/>
-  </a>&nbsp;&nbsp;
+  </a>  
   <a href="https://www.gnu.org/licenses/gpl-3.0">
     <img alt="License: GPL v3" src="https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge"/>
-  </a>&nbsp;&nbsp;
+  </a>  
 </p>
 
 ## 📝 Table of Contents
@@ -48,8 +48,8 @@ Toon Shader for Blender and GooEngine is inspired by <a href="https://www.youtub
 > [!WARNING]
 > Blender version **3.x.x** or **older** will cause unexpected issues or crashing.
 
-| Require name          | Description                  | Where To Download                                                                                  |    Is    |
-| --------------------- | ---------------------------- | -------------------------------------------------------------------------------------------------- | :------: |
+| Require name          | Description                  | Where To Download                                                                                  | Is       |
+| --------------------- | ---------------------------- | -------------------------------------------------------------------------------------------------- |:--------:|
 | Blender               | For LSCherry                 | <a href="https://www.blender.org/download/">Download</a>                                           | Required |
 | Auto Reload Libraries | Auto reload linked libraries | <a href="https://github.com/lvoxx/LSCherry/blob/main/addon/auto_reload_libraries.zip">Download</a> | Required |
 | VF PlanarUV           | For Frequent Hair Highlight  | <a href="https://github.com/lvoxx/LSCherry/blob/main/addon/VF_planarUV.py">Download</a>            | Optional |
@@ -68,14 +68,18 @@ Toon Shader for Blender and GooEngine is inspired by <a href="https://www.youtub
 **Requirements:** Blender 5.2 or later.
 
 1. Open **Edit → Preferences → Asset Libraries**.
-2. Click the `+` button.
-3. Select **Add Remote Asset Library**.
-4. Enter the following information:
 
+2. Click the `+` button.
+
+3. Select **Add Remote Asset Library**.
+
+4. Enter the following information:
+   
    - **Name:** `LSCherry`
    - **URL:** `https://lvoxx.github.io/LSCherry/`
 
 5. Click **Add Library** to register the remote library.
+
 6. Open the **Asset Browser** and select your newly added library.
 
 <img width="683" height="251" alt="image" src="https://github.com/user-attachments/assets/4e31f15a-760e-48b3-a01c-e9046e9a9618" />
@@ -89,7 +93,6 @@ You can now browse available assets, view their thumbnails, and download individ
 ---
 
 3. **Setup**
-
 - Add a Sun Light as the main light source and name it **MLight**.
 
 - Turn on AutoSync mode. For performance reasons, don’t keep it ON in the final Blender file.
@@ -97,7 +100,7 @@ You can now browse available assets, view their thumbnails, and download individ
 > [!TIP]
 > You can change any collection and light object name as you want. For best practice I recommend keeping the default MLight and set the collection to be tracked root character collection. </br>
 > **Example**
->
+> 
 > ```
 > ├── Character Package -> Set as being tracked collection
 > |   ├── Sub Col 1
@@ -121,8 +124,9 @@ You can now browse available assets, view their thumbnails, and download individ
    → For others setup and deep knowledge, navigate to [Wiki](https://github.com/lvoxx/LSCherry/wiki)
 
 <img width="auto" height="600" alt="ảnh" src="docs\assets\maketoon-preview.png" />
-   
+
 ---
+
 5. Yes, its done ✨🎉🎉. If you want to use additional features or pre-built packages, please search for nodes within the materials present in the LSCherry object or those prefixed with "Game Name". Example: HI3, GI, HSR,... find more prefix at [Build-in Toon Support For Games](#build-in)
 
 ## 🚀 Quick Start <a name = "quick-start"></a>
@@ -145,26 +149,26 @@ Since LSCherry was cross-toon, i has developed many choices for different styles
 
 ## 📦 Build-in Toon Support For Games <a name = "build-in"></a>
 
-| Package               |  Prefix  | Starter Pack |
-| --------------------- | :------: | :----------: |
-| Honkai Impact 3       |   HI3    |      ❌      |
-| Genshin Impact        |    GI    |      ❌      |
-| Zenless Zone Zero     |   ZZZ    |      ❌      |
-| Honkai Starrail       |   HSR    |      ❌      |
-| Strinova              | Strinova |      ✔️      |
-| Punishing: Gray Raven |   PGR    |      ❌      |
-| Girls Frontline 2     |   GF2    |      ❌      |
-| Persona Series        |   PSN    |      ❌      |
-| Wuthering Waves       |    WW    |      ❌      |
-| Aether Gazer          |    AG    |      ❌      |
-| Project Snow          |   PJS    |      ❌      |
+| Package               | Prefix   | Starter Pack |
+| --------------------- |:--------:|:------------:|
+| Honkai Impact 3       | HI3      | ❌            |
+| Genshin Impact        | GI       | ❌            |
+| Zenless Zone Zero     | ZZZ      | ❌            |
+| Honkai Starrail       | HSR      | ❌            |
+| Strinova              | Strinova | ✔️           |
+| Punishing: Gray Raven | PGR      | ❌            |
+| Girls Frontline 2     | GF2      | ❌            |
+| Persona Series        | PSN      | ❌            |
+| Wuthering Waves       | WW       | ❌            |
+| Aether Gazer          | AG       | ❌            |
+| Project Snow          | PJS      | ❌            |
 
 ## 🔧 Tests File <a name = "tests"></a>
 
 Check out test file using build-in packages.
 [Go To Tests](https://github.com/lvoxx/LSCherry/tree/main/test)
 
-#### Elysia - Honkai Impact 3 
+#### Elysia - Honkai Impact 3
 
 <img src="https://github.com/lvoxx/LSCherry/assets/95278222/2801a4a4-3923-4fb1-bdae-f279fa876f15" width = "350"/>
 
@@ -181,12 +185,12 @@ Check for guild lines in my repos wiki</br>
 
 Respect for those who have created wonderful addons and library.
 
-|                                                                                                                                         Author                                                                                                                                          |                                                                                                                                          Auto Reload Libraries                                                                                                                                          |                                                                                                                                            VF PlanarUV                                                                                                                                            |                                                                                                                                 Mesh Fairing Master                                                                                                                                 |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Author                                                                                                                                                                                                                                                                                  | Auto Reload Libraries                                                                                                                                                                                                                                                                                   | VF PlanarUV                                                                                                                                                                                                                                                                                       | Mesh Fairing Master                                                                                                                                                                                                                                                                 |
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | [<img src="https://github.com/lvoxx.png?size=250" width=115><br><sub>@lvoxx</sub>](https://github.com/lvoxx) <br><br> [![Github-sponsors](https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=#EA4AAA)](https://www.patreon.com/lvoxxArtist) | [<img src="https://github.com/kitt-cat.png?size=250" width=115><br><sub>@gandalf3</sub>](https://github.com/kitt-cat) <br><br> [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kitt-cat/auto-reload-linked-libraries) | [<img src="https://github.com/jeinselen.png?size=250" width=115><br><sub>@jeinselen</sub>](https://github.com/jeinselen) <br><br> [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jeinselen/VF-BlenderPlanarUV) | [<img src="https://github.com/fedackb.png?size=250" width=115><br><sub>@fedackb</sub>](https://github.com/fedackb) <br><br> [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fedackb/mesh-fairing) |
 
 ## 🎉 Acknowledgements <a name = "acknowledgement"></a>
 
-|                                                                                                                                                                   Inspiration by<br>aVersionOfReality                                                                                                                                                                    |
-| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Inspiration by<br>aVersionOfReality                                                                                                                                                                                                                                                                                                                                      |
+|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | [<img src="https://yt3.googleusercontent.com/3eV9mOZaAJ9Uh16gMaiq8pXwPe9lVlk-K3UR4pkzZ3ggKT7zA-ZZ8GlUqjsvfy6vmIRbURlq=s160-c-k-c0x00ffffff-no-rj" width=115><br>](https://www.youtube.com/@aVersionOfReality)<br> [![Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aVersionOfReality) |
